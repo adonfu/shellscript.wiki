@@ -5,3 +5,5 @@ Welcome to the shellscript wiki!
 [https访问](https://github.com/adonfu/shellscript/wiki/https%E8%AE%BF%E9%97%AE)
 
 [Redis漏洞](https://github.com/adonfu/shellscript/wiki/Redis%E6%BC%8F%E6%B4%9E)
+
+[MySQL弱口令](https://github.com/adonfu/shellscript/wiki/MySQL%E5%BC%B1%E5%8F%A3%E4%BB%A4)
