@@ -28,5 +28,5 @@
 * useradd -M -s /sbin/nologin redis #以较低权限账号运行Redis服务
 
 
-Redis漏漏洞洞攻击:https://www.seebug.org/vuldb/ssvid-89715
+Redis漏洞攻击:https://www.seebug.org/vuldb/ssvid-89715
 
